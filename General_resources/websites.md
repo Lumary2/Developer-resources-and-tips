@@ -1,5 +1,7 @@
 ### Learning Websites
 
+- [Common JSON Parse Errors and How to Fix Them (BestJSON)](https://bestjson.com/learn/fix-json-parse-errors) : Free reference to JSON quotes, commas, arrays, escaped strings and reviewing repairs.
+
 - [w3schools](www.w3schools.com) : Learn HTML, CSS, JavaScript, SQL and more for free. Excellent for beginners.
 
 - [Codecademy](www.codecademy.com) : Offers courses in Web Development, Data Science, Computer Science and more. Free and paid options.
